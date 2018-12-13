@@ -1,1 +1,1 @@
-[Postman Share Link](https://www.getpostman.com/collections/f6c8ca8ff04d2c6ac3ba)
+[Postman Share Link](https://documenter.getpostman.com/view/6098243/RzfmDm78)
